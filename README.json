@@ -21,7 +21,7 @@
                 "open_issues": 137,
                 "owner": "circlefin",
                 "repo": "stablecoin-evm",
-                "stars": 812,
+                "stars": 814,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:20.325Z"
@@ -162,8 +162,8 @@
                 "id": 373762612,
                 "language": "TypeScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T10:10:04Z",
-                "open_issues": 61,
+                "last_commit": "2026-11-28T02:08:17Z",
+                "open_issues": 62,
                 "owner": "threshold-network",
                 "repo": "tbtc-v2",
                 "stars": 90,
@@ -269,11 +269,11 @@
                 "id": 238797860,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-27T16:23:59Z",
-                "open_issues": 914,
+                "last_commit": "2026-11-28T08:32:36Z",
+                "open_issues": 910,
                 "owner": "ethereum-optimism",
                 "repo": "optimism",
-                "stars": 6499,
+                "stars": 6498,
                 "topics": [
                   "ethereum",
                   "l2-scaling",
@@ -386,7 +386,7 @@
                 "language": "TypeScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T15:57:39Z",
-                "open_issues": 163,
+                "open_issues": 162,
                 "owner": "RabbyHub",
                 "repo": "Rabby",
                 "stars": 1943,
@@ -411,7 +411,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:27:43.788Z",
+    "last_updated": "2026-11-28T17:11:59.949Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome decentralized finance projects",
@@ -423,7 +423,7 @@
       "open_issues": 90,
       "owner": "ong",
       "repo": "awesome-decentralized-finance",
-      "stars": 1673,
+      "stars": 1672,
       "topics": [
         "awesome",
         "awesome-list",
