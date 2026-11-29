@@ -162,8 +162,8 @@
                 "id": 373762612,
                 "language": "TypeScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T02:08:17Z",
-                "open_issues": 62,
+                "last_commit": "2026-11-28T20:52:11Z",
+                "open_issues": 63,
                 "owner": "threshold-network",
                 "repo": "tbtc-v2",
                 "stars": 90,
@@ -269,8 +269,8 @@
                 "id": 238797860,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-28T08:32:36Z",
-                "open_issues": 910,
+                "last_commit": "2026-11-29T00:01:54Z",
+                "open_issues": 913,
                 "owner": "ethereum-optimism",
                 "repo": "optimism",
                 "stars": 6498,
@@ -389,7 +389,7 @@
                 "open_issues": 162,
                 "owner": "RabbyHub",
                 "repo": "Rabby",
-                "stars": 1943,
+                "stars": 1944,
                 "topics": [
                   "blockchain",
                   "chrome-extension",
@@ -411,7 +411,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:11:59.949Z",
+    "last_updated": "2026-11-29T17:10:59.121Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome decentralized finance projects",
