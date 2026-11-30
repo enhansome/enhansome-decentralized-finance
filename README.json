@@ -21,7 +21,7 @@
                 "open_issues": 137,
                 "owner": "circlefin",
                 "repo": "stablecoin-evm",
-                "stars": 814,
+                "stars": 815,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:20.325Z"
@@ -162,8 +162,8 @@
                 "id": 373762612,
                 "language": "TypeScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T20:52:11Z",
-                "open_issues": 63,
+                "last_commit": "2026-11-30T12:40:49Z",
+                "open_issues": 64,
                 "owner": "threshold-network",
                 "repo": "tbtc-v2",
                 "stars": 90,
@@ -269,8 +269,8 @@
                 "id": 238797860,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-29T00:01:54Z",
-                "open_issues": 913,
+                "last_commit": "2026-11-30T21:19:35Z",
+                "open_issues": 912,
                 "owner": "ethereum-optimism",
                 "repo": "optimism",
                 "stars": 6498,
@@ -328,7 +328,7 @@
                 "open_issues": 152,
                 "owner": "matter-labs",
                 "repo": "zksync-era",
-                "stars": 3231,
+                "stars": 3230,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:20.325Z"
@@ -385,8 +385,8 @@
                 "id": 356248265,
                 "language": "TypeScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T15:57:39Z",
-                "open_issues": 162,
+                "last_commit": "2026-11-30T14:13:03Z",
+                "open_issues": 165,
                 "owner": "RabbyHub",
                 "repo": "Rabby",
                 "stars": 1944,
@@ -411,7 +411,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:10:59.121Z",
+    "last_updated": "2026-11-30T21:40:36.781Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome decentralized finance projects",
@@ -423,7 +423,7 @@
       "open_issues": 90,
       "owner": "ong",
       "repo": "awesome-decentralized-finance",
-      "stars": 1672,
+      "stars": 1671,
       "topics": [
         "awesome",
         "awesome-list",
